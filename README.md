@@ -45,16 +45,21 @@ After checking out the repo, run `bin/setup` to install dependencies. Then, run 
 
 To install this gem onto your local machine, run `bundle exec rake install`. To release a new version, update the version number in `version.rb`, and then run `bundle exec rake release`, which will create a git tag for the version, push git commits and the created tag, and push the `.gem` file to [rubygems.org](https://rubygems.org).
 
-I have been trying out rv, so a build test cycle becomes:
+### build test cycle becomes:
 ```
 rv run bundle exec rake compile
 rv run rake test
 ```
 
-Building and installing local gem with rv:
+### Building and installing local gem with rv:
 ```
 rv run gem build tmpfile.gemspec
 rv run bundle exec rake install
+```
+### Released with
+```
+git tag -a 1.0.2 -m "Tmpfile release '1.0.2'"; git push
+rv run bundle exec rake release
 ```
 
 ## License
