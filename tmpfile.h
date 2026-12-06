@@ -1,9 +1,10 @@
-#include <stdio.h>
-
 #ifndef TMPFILE
 #define TMPFILE
 
-	typedef struct tmpfile
+#include <ruby.h>
+#include <stdio.h>
+
+typedef struct tmpfile
 	{
 		FILE *fp;
 		char filename[256];
@@ -12,4 +13,3 @@
 	} Tmpfile;
 
 #endif //TMPFILE
-
