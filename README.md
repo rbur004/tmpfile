@@ -1,8 +1,9 @@
 # Tmpfile
 
-TODO: Delete this and the text below, and describe your gem
+ca. 2012 learning exercise for writing a C extension for Ruby. 
+Created a better temporary file gem than the then Ruby tempfile gem. 
 
-Welcome to your new gem! In this directory, you'll find the files you need to be able to package up your Ruby library into a gem. Put your Ruby code in the file `lib/tmpfile`. To experiment with that code, run `bin/console` for an interactive prompt.
+The newer version of tempfile has improved a lot, so this gem hasn't been needed for sometime. It is still a good reference and test gem for me.
 
 ## Installation
 
@@ -21,19 +22,8 @@ gem install UPDATE_WITH_YOUR_GEM_NAME_IMMEDIATELY_AFTER_RELEASE_TO_RUBYGEMS_ORG
 ```
 
 ## Usage
+See test/test_tmpfile.rb
 ```
-<<<<<<< HEAD
-	#Create a named temporary file, that gets deleted at the end of the block
-	TmpFileMod::TmpFile.open('/tmp/xxx','w+') do |fd|
-		...
-	end
-
-	#For debugging, the delete on close can be disabled.
-	TmpFile.open('/tmp/xxx','w+') do |fd|
-    	#fd.no_unlink; #For testing, so we can see what was produced.
-		...
-	end
-=======
 require 'tmpfile'
 include
 
@@ -47,7 +37,6 @@ TmpFileMod::TmpFile.open('/tmp/xxx','w+') do |fd|
   #fd.no_unlink; #For testing, so we can see what was produced.
 	...
 end
->>>>>>> e7d5a5faa8b4f9c353ecc1f35559f6fc12b40761
 ```
 
 ## Development
@@ -56,9 +45,11 @@ After checking out the repo, run `bin/setup` to install dependencies. Then, run 
 
 To install this gem onto your local machine, run `bundle exec rake install`. To release a new version, update the version number in `version.rb`, and then run `bundle exec rake release`, which will create a git tag for the version, push git commits and the created tag, and push the `.gem` file to [rubygems.org](https://rubygems.org).
 
-## Contributing
-
-Bug reports and pull requests are welcome on GitHub at https://github.com/[USERNAME]/tmpfile.
+I have been trying out rv, so a build test cycle becomes:
+```
+rv run bundle exec rake compile
+rv run rake test
+```
 
 ## License
 
