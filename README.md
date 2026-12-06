@@ -51,6 +51,12 @@ rv run bundle exec rake compile
 rv run rake test
 ```
 
+Building and installing local gem with rv:
+```
+rv run gem build tmpfile.gemspec
+rv run bundle exec rake install
+```
+
 ## License
 
 The gem is available as open source under the terms of the [MIT License](https://opensource.org/licenses/MIT).
