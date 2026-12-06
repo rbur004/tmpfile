@@ -1,4 +1,14 @@
-*.o
-*.so
+/.bundle/
+/.yardoc
+/_yardoc/
+/coverage/
+/doc/
+/pkg/
+/spec/reports/
+/tmp/
 *.bundle
-Makefile
+*.so
+*.o
+*.a
+mkmf.log
+.DS_Store
