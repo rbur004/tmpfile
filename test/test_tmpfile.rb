@@ -17,14 +17,55 @@ class TestTmpfile < Minitest::Test
     refute_path_exists(tmp_filename)
   end
 
-  def test_file_create_retain
+  def test_file_create_unlink
     test_data = gen_test_data
-    tmp_filename = "/tmp/tmp_test_retain_#{Time.new.strftime("%Y%m%d%H%M%S")}"
-    response_data = file_create_retrieve(file: tmp_filename, test_data: test_data, unlink: false)
+    tmp_filename = "/tmp/tmp_test_delete_#{Time.new.strftime("%Y%m%d%H%M%S")}"
+    response_data = file_create_retrieve(file: tmp_filename, test_data: test_data)
     assert_equal test_data, response_data
     # File shouldn't exist. It should have been created without an entry in the file system.
+    refute_path_exists(tmp_filename)
+  end
+
+  # Create Tempfile that is no deleted on close
+  def test_file_new_create_retain
+    test_data = gen_test_data
+    tmp_filename = "/tmp/tmp_new_test_create_retain_#{Time.new.strftime("%Y%m%d%H%M%S")}"
+    fp = TmpFileMod::TmpFile.new(tmp_filename, 'w+', unlink: :no)
+    refute fp.unlink?
+    fp.close
     assert_path_exists(tmp_filename)
     File.unlink(tmp_filename)
+  end
+
+  # Create Tmpfile with unlink on close
+  def test_file_new_create_unlink
+    test_data = gen_test_data
+    tmp_filename = "/tmp/tmp_test_new_create_unlink_#{Time.new.strftime("%Y%m%d%H%M%S")}"
+    fp = TmpFileMod::TmpFile.new(tmp_filename, 'w+', unlink: :auto)
+    assert fp.unlink?
+    fp.close
+    refute_path_exists(tmp_filename)
+  end
+
+  # Expect exception
+  def test_bad_unlink
+    test_data = gen_test_data
+    tmp_filename = "/tmp/tmp_test_new_create_bad_#{Time.new.strftime("%Y%m%d%H%M%S")}"
+    assert_raises(ArgumentError) do
+      fp = TmpFileMod::TmpFile.new(tmp_filename, 'w+', unlink: :bad)
+      fp.close
+    end
+  end
+
+
+  # Create Tmpfile and unlink immediately, so there is no file system entry
+  def test_file_new_create_unlink_now
+    test_data = gen_test_data
+    tmp_filename = "/tmp/tmp_test_new_create_unlink_now_#{Time.new.strftime("%Y%m%d%H%M%S")}"
+    fp = TmpFileMod::TmpFile.new(tmp_filename, 'w+', unlink: :now)
+    assert fp.unlinked?
+    refute_path_exists(tmp_filename)
+    fp.close
   end
 
   def test_byte_operations
