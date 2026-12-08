@@ -1,0 +1,3569 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>
+  Class: TmpFileMod::TmpFile
+  
+    &mdash; Documentation by YARD 0.9.46
+  
+</title>
+
+  <link rel="stylesheet" href="../css/style.css" type="text/css">
+
+  <link rel="stylesheet" href="../css/common.css" type="text/css">
+
+<script type="text/javascript">
+  pathId = "TmpFileMod::TmpFile";
+  relpath = '../';
+</script>
+
+
+  <script type="text/javascript" charset="utf-8" src="../js/jquery.js"></script>
+
+  <script type="text/javascript" charset="utf-8" src="../js/app.js"></script>
+
+
+  </head>
+  <body>
+    <div id="main_progress" aria-hidden="true"></div>
+
+    <div class="nav_wrap">
+      <iframe id="nav" src="../class_list.html?1"></iframe>
+      <div id="resizer"></div>
+    </div>
+
+    <div id="main" tabindex="-1">
+      <div id="header">
+        <div id="menu">
+  
+    <a href="../_index.html">Index (T)</a> &raquo;
+    <span class='title'><span class='object_link'><a href="../TmpFileMod.html" title="TmpFileMod (module)">TmpFileMod</a></span></span>
+     &raquo; 
+    <span class="title">TmpFile</span>
+  
+</div>
+
+        <div id="search">
+  
+    <a class="full_list_link" id="class_list_link"
+        href="../class_list.html">
+
+        <svg width="24" height="24">
+          <rect x="0" y="4" width="24" height="4" rx="1" ry="1"></rect>
+          <rect x="0" y="12" width="24" height="4" rx="1" ry="1"></rect>
+          <rect x="0" y="20" width="24" height="4" rx="1" ry="1"></rect>
+        </svg>
+    </a>
+  
+</div>
+        <div class="clear"></div>
+      </div>
+
+      <div id="content"><h1>Class: TmpFileMod::TmpFile
+  
+  
+  
+</h1>
+<div class="box_info">
+  
+  <dl>
+    <dt>Inherits:</dt>
+    <dd>
+      <span class="inheritName">Object</span>
+      
+        <ul class="fullTree">
+          <li>Object</li>
+          
+            <li class="next">TmpFileMod::TmpFile</li>
+          
+        </ul>
+        <a href="#" class="inheritanceTree">show all</a>
+      
+    </dd>
+  </dl>
+  
+
+  
+  
+  
+  
+  
+
+  
+
+  
+  <dl>
+    <dt>Defined in:</dt>
+    <dd>ext/tmpfile/tmpfile.c
+</dd>
+  </dl>
+  
+</div>
+
+
+
+
+
+
+
+
+  
+    <h2>
+      Class Method Summary
+      <small><a href="#" class="summary_toggle">collapse</a></small>
+    </h2>
+
+    <ul class="summary">
+      
+        <li class="public ">
+  <span class="summary_signature">
+    
+      <a href="#exec-class_method" title="exec (class method)">.<strong>exec</strong>(path, args = nil)  &#x21d2; Integer </a>
+    
+
+    
+  </span>
+  
+  
+  
+  
+  
+  
+  
+
+  
+    <span class="summary_desc"><div class='inline'><p>Odd inclusion: Was playing and left this here.</p></div></span>
+  
+</li>
+
+      
+        <li class="public ">
+  <span class="summary_signature">
+    
+      <a href="#open-class_method" title="open (class method)">.<strong>open</strong>(filename, flags) {|Tmpfile| ... } &#x21d2; Tmpfile </a>
+    
+
+    
+  </span>
+  
+  
+  
+  
+  
+  
+  
+
+  
+    <span class="summary_desc"><div class='inline'><p>Class method: Tmpfile.new(args), yield tf, Tmpfile.close(tf).</p></div></span>
+  
+</li>
+
+      
+    </ul>
+    
+  
+    <h2>
+      Instance Method Summary
+      <small><a href="#" class="summary_toggle">collapse</a></small>
+    </h2>
+
+    <ul class="summary">
+      
+        <li class="public ">
+  <span class="summary_signature">
+    
+      <a href="#auto_unlink-instance_method" title="#auto_unlink (instance method)">#<strong>auto_unlink</strong>(tf)  &#x21d2; Tmpfile </a>
+    
+
+    
+  </span>
+  
+  
+  
+  
+  
+  
+  
+
+  
+    <span class="summary_desc"><div class='inline'><p>We delete the file directory entry on close.</p></div></span>
+  
+</li>
+
+      
+        <li class="public ">
+  <span class="summary_signature">
+    
+      <a href="#close-instance_method" title="#close (instance method)">#<strong>close</strong>(tf)  &#x21d2; Tmpfile </a>
+    
+
+    
+  </span>
+  
+  
+  
+  
+  
+  
+  
+
+  
+    <span class="summary_desc"><div class='inline'><p>Close an open tf file.</p></div></span>
+  
+</li>
+
+      
+        <li class="public ">
+  <span class="summary_signature">
+    
+      <a href="#each_line-instance_method" title="#each_line (instance method)">#<strong>each_line</strong>(tf) {|String| ... } &#x21d2; Tmpfile </a>
+    
+
+    
+  </span>
+  
+  
+  
+  
+  
+  
+  
+
+  
+    <span class="summary_desc"><div class='inline'><p>Read each line from a file.</p></div></span>
+  
+</li>
+
+      
+        <li class="public ">
+  <span class="summary_signature">
+    
+      <a href="#eof%3F-instance_method" title="#eof? (instance method)">#<strong>eof?</strong>(tf)  &#x21d2; Boolean </a>
+    
+
+    
+  </span>
+  
+  
+  
+  
+  
+  
+  
+
+  
+    <span class="summary_desc"><div class='inline'><p>Is the eof flag set.</p></div></span>
+  
+</li>
+
+      
+        <li class="public ">
+  <span class="summary_signature">
+    
+      <a href="#flush-instance_method" title="#flush (instance method)">#<strong>flush</strong>(tf)  &#x21d2; Tmpfile </a>
+    
+
+    
+  </span>
+  
+  
+  
+  
+  
+  
+  
+
+  
+    <span class="summary_desc"><div class='inline'><p>Ensure buffered output has been writen to the file.</p></div></span>
+  
+</li>
+
+      
+        <li class="public ">
+  <span class="summary_signature">
+    
+      <a href="#ftell-instance_method" title="#ftell (instance method)">#<strong>ftell</strong>(tf)  &#x21d2; Integer </a>
+    
+
+    
+  </span>
+  
+  
+  
+  
+  
+  
+  
+
+  
+    <span class="summary_desc"><div class='inline'><p>File pointer position in bytes (maximum is the files size).</p></div></span>
+  
+</li>
+
+      
+        <li class="public ">
+  <span class="summary_signature">
+    
+      <a href="#getc-instance_method" title="#getc (instance method)">#<strong>getc</strong>(tf)  &#x21d2; Integer|nil </a>
+    
+
+    
+  </span>
+  
+  
+  
+  
+  
+  
+  
+
+  
+    <span class="summary_desc"><div class='inline'><p>Read a single byte.</p></div></span>
+  
+</li>
+
+      
+        <li class="public ">
+  <span class="summary_signature">
+    
+      <a href="#gets-instance_method" title="#gets (instance method)">#<strong>gets</strong>(tf)  &#x21d2; String|nil </a>
+    
+
+    
+  </span>
+  
+  
+  
+  
+  
+  
+  
+
+  
+    <span class="summary_desc"><div class='inline'><p>Read a line.</p></div></span>
+  
+</li>
+
+      
+        <li class="public ">
+  <span class="summary_signature">
+    
+      <a href="#initialize-instance_method" title="#new (instance method)">#<strong>new</strong>(filename, flags, unlink: nil)  &#x21d2; Tmpfile </a>
+    
+
+    
+  </span>
+  
+  
+    <span class="note title constructor">constructor</span>
+  
+  
+  
+  
+  
+  
+
+  
+    <span class="summary_desc"><div class='inline'><p>Class initializer.</p></div></span>
+  
+</li>
+
+      
+        <li class="public ">
+  <span class="summary_signature">
+    
+      <a href="#no_unlink-instance_method" title="#no_unlink (instance method)">#<strong>no_unlink</strong>(tf)  &#x21d2; Tmpfile </a>
+    
+
+    
+  </span>
+  
+  
+  
+  
+  
+  
+  
+
+  
+    <span class="summary_desc"><div class='inline'><p>We don't delete the file directory entry on close.</p></div></span>
+  
+</li>
+
+      
+        <li class="public ">
+  <span class="summary_signature">
+    
+      <a href="#print-instance_method" title="#print (instance method)">#<strong>print</strong>(tf, strings)  &#x21d2; Tmpfile </a>
+    
+
+    
+  </span>
+  
+  
+  
+  
+  
+  
+  
+
+  
+    <span class="summary_desc"><div class='inline'><p>Mimic Ruby print.</p></div></span>
+  
+</li>
+
+      
+        <li class="public ">
+  <span class="summary_signature">
+    
+      <a href="#putc-instance_method" title="#putc (instance method)">#<strong>putc</strong>(tf, byte)  &#x21d2; Integer </a>
+    
+
+    
+  </span>
+  
+  
+  
+  
+  
+  
+  
+
+  
+    <span class="summary_desc"><div class='inline'><p>Write a single byte the open File.</p></div></span>
+  
+</li>
+
+      
+        <li class="public ">
+  <span class="summary_signature">
+    
+      <a href="#puts-instance_method" title="#puts (instance method)">#<strong>puts</strong>(tf, strings)  &#x21d2; Tmpfile </a>
+    
+
+    
+  </span>
+  
+  
+  
+  
+  
+  
+  
+
+  
+    <span class="summary_desc"><div class='inline'><p>Mimic Ruby puts, adding a '\n' if a string doesn't have one.</p></div></span>
+  
+</li>
+
+      
+        <li class="public ">
+  <span class="summary_signature">
+    
+      <a href="#rewind-instance_method" title="#rewind (instance method)">#<strong>rewind</strong>(tf, byte = nil)  &#x21d2; Tmpfile </a>
+    
+
+    
+  </span>
+  
+  
+  
+  
+  
+  
+  
+
+  
+    <span class="summary_desc"><div class='inline'><p>Go to the begining of the file, unless byte is given.</p></div></span>
+  
+</li>
+
+      
+        <li class="public ">
+  <span class="summary_signature">
+    
+      <a href="#seek-instance_method" title="#seek (instance method)">#<strong>seek</strong>(tf, byte = 0, whence = IO::SEEK_SET)  &#x21d2; Tmpfile </a>
+    
+
+    
+  </span>
+  
+  
+  
+  
+  
+  
+  
+
+  
+    <span class="summary_desc"><div class='inline'><p>Go to a byte in the File (0 origin).</p></div></span>
+  
+</li>
+
+      
+        <li class="public ">
+  <span class="summary_signature">
+    
+      <a href="#seek_end-instance_method" title="#seek_end (instance method)">#<strong>seek_end</strong>(tf)  &#x21d2; Tmpfile </a>
+    
+
+    
+  </span>
+  
+  
+  
+  
+  
+  
+  
+
+  
+    <span class="summary_desc"><div class='inline'><p>Go to the end of the file.</p></div></span>
+  
+</li>
+
+      
+        <li class="public ">
+  <span class="summary_signature">
+    
+      <a href="#to_s-instance_method" title="#to_s (instance method)">#<strong>to_s</strong>(tf)  &#x21d2; String </a>
+    
+
+    
+  </span>
+  
+  
+  
+  
+  
+  
+  
+
+  
+    <span class="summary_desc"><div class='inline'><p>Debugging dump of tf structure as a string.</p></div></span>
+  
+</li>
+
+      
+        <li class="public ">
+  <span class="summary_signature">
+    
+      <a href="#unlink-instance_method" title="#unlink (instance method)">#<strong>unlink</strong>(tf)  &#x21d2; Tmpfile </a>
+    
+
+    
+  </span>
+  
+  
+  
+  
+  
+  
+  
+
+  
+    <span class="summary_desc"><div class='inline'><p>Immediately delete the files directory entry.</p></div></span>
+  
+</li>
+
+      
+        <li class="public ">
+  <span class="summary_signature">
+    
+      <a href="#unlink%3F-instance_method" title="#unlink? (instance method)">#<strong>unlink?</strong>(tf)  &#x21d2; Boolean </a>
+    
+
+    
+  </span>
+  
+  
+  
+  
+  
+  
+  
+
+  
+    <span class="summary_desc"><div class='inline'><p>Test to see if the unlink flag is set.</p></div></span>
+  
+</li>
+
+      
+        <li class="public ">
+  <span class="summary_signature">
+    
+      <a href="#unlinked%3F-instance_method" title="#unlinked? (instance method)">#<strong>unlinked?</strong>(tf)  &#x21d2; Boolean </a>
+    
+
+    
+  </span>
+  
+  
+  
+  
+  
+  
+  
+
+  
+    <span class="summary_desc"><div class='inline'><p>Test to see if the unlink flag is set.</p></div></span>
+  
+</li>
+
+      
+    </ul>
+    
+  
+
+<div id="constructor_details" class="method_details_list">
+  <h2>Constructor Details</h2>
+  
+    <div class="method_details first">
+  <h3 class="signature first" id="initialize-instance_method">
+  
+    #<strong>new</strong>(filename, flags, unlink: nil)  &#x21d2; <tt>Tmpfile</tt> 
+  
+
+  
+
+  
+</h3><div class="docstring">
+  <div class="discussion">
+    
+
+  </div>
+</div>
+<div class="tags">
+  
+  <div class="docstring">
+  <div class="discussion">
+    <p>Class initializer. Opens/Creates file with libc fopen</p>
+
+  </div>
+</div>
+<div class="tags">
+  <p class="tag_title">Parameters:</p>
+<ul class="param">
+  
+    <li>
+      
+        <span class='name'>filename</span>
+      
+      
+        <span class='type'>(<tt>String</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>Must conform to file system naming rules</p></div>
+      
+    </li>
+  
+    <li>
+      
+        <span class='name'>flags</span>
+      
+      
+        <span class='type'>(<tt>String</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>r,w,a,r+,w+,a+ (see fopen flags)</p></div>
+      
+    </li>
+  
+    <li>
+      
+        <span class='name'>unlink</span>
+      
+      
+        <span class='type'>(<tt>:auto</tt>, <tt>:no</tt>, <tt>:now</tt>)</span>
+      
+      
+        <em class="default">(defaults to: <tt>nil</tt>)</em>
+      
+      
+        &mdash;
+        <div class='inline'><p>Optionally set the unlink flag, or immediately unlink the file.
+Default is :auto, which deletes the file on close, but will leave the file on a crash.</p></div>
+      
+    </li>
+  
+</ul>
+
+<p class="tag_title">Raises:</p>
+<ul class="raise">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>rb_eArgError</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>File error on open.</p></div>
+      
+    </li>
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>rb_eTypeError</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>filename or flags not a String</p></div>
+      
+    </li>
+  
+</ul>
+
+</div>
+
+
+</div><table class="source_code">
+  <tr>
+    <td>
+      <pre class="lines">
+
+
+74
+75
+76
+77
+78
+79
+80
+81
+82
+83
+84
+85
+86
+87
+88
+89
+90
+91
+92
+93
+94
+95
+96
+97
+98
+99
+100
+101
+102
+103
+104
+105
+106
+107
+108
+109
+110
+111
+112
+113
+114
+115
+116
+117
+118
+119
+120
+121
+122
+123
+124
+125
+126
+127
+128
+129
+130
+131
+132
+133
+134
+135
+136</pre>
+    </td>
+    <td>
+      <pre class="code"><span class="info file"># File 'ext/tmpfile/tmpfile.c', line 74</span>
+
+static VALUE tmp_initialize(int argc, VALUE *argv, VALUE obj)
+{
+VALUE filename, flags;
+VALUE kwargs; // keywords passed in
+ID kw_ids[1]; // Keyword symbols we accept
+VALUE kw_values[1]; // Keyword VALUES we got passed
+Tmpfile *tf;
+FILE *fp;
+char *filename_p, *flags_p;
+
+  // &quot;20:&quot;, is 2 required arguments, 0 no unrequired arguments, : key word arguments
+  rb_scan_args(argc, argv, &quot;20:&quot;, &amp;filename, &amp;flags, &amp;kwargs);
+  if(TYPE(filename) != T_STRING)
+    rb_raise(rb_eTypeError, &quot;tmp_initialize: Filename should be a String&quot;);
+
+  if(TYPE(flags) != T_STRING)
+    rb_raise(rb_eTypeError, &quot;tmp_initialize: Flags should be a String&quot;);
+
+  // Data_Get_Struct(obj, Tmpfile, tf);
+  TypedData_Get_Struct(obj, Tmpfile, &amp;tmp_type, tf); // Newer form of Data_Get_Struct
+
+  // Define keywords we expect to see
+  kw_ids[0] = rb_intern(&quot;unlink&quot;);
+  // Extract 1 optional keywords into kw_values, nb. 0 required keywords
+  rb_get_kwargs(kwargs, kw_ids, 0, 1, kw_values);
+
+
+  filename_p = StringValuePtr(filename);
+  flags_p = StringValuePtr(flags);
+  if( ( fp = fopen(filename_p, flags_p)) == NULL)
+    rb_raise(rb_eArgError, &quot;tmp_initialize: %s&quot;, strerror(errno));
+
+  tf-&gt;fp = fp;
+  strcpy(tf-&gt;filename, filename_p);
+  strcpy(tf-&gt;flags, flags_p);
+
+  if (kw_values[0] == Qundef) {
+    tf-&gt;no_unlink =  0; // Actually the default, as we used calloc, which left this field 0
+  } else {
+    if (SYMBOL_P(kw_values[0])) {
+      if (kw_values[0] == ID2SYM(rb_intern(&quot;auto&quot;))) {
+          tf-&gt;no_unlink = 0; // Default. We will delete the file on closing it (not after a crash though)
+      }
+      else if (kw_values[0] == ID2SYM(rb_intern(&quot;no&quot;))) {
+        tf-&gt;no_unlink = 1; // File is not deleted on close
+      }
+      else if (kw_values[0] == ID2SYM(rb_intern(&quot;now&quot;))) {
+        tf-&gt;no_unlink = -1; // We don&#39;t need to unlink on close, as we already have.
+        if (unlink(filename_p) != 0) // File is deleted from the directory immediately. We still have an open descriptor
+          rb_raise(rb_eRuntimeError, &quot;tmp_each_line: Unlink of \&quot;%s\&quot; failed!&quot;, filename_p); // need to change error type.
+        tf-&gt;filename[0] = &#39;\0&#39;; // File is nolonger accessible by name
+      } else {
+          unlink(filename_p);
+          rb_raise( rb_eArgError,  &quot;tmp_initialize: unlink: expected [ :now, :auto, :no ] Got %s&quot;, rb_id2name(SYM2ID(kw_values[0])));
+      }
+    } else {
+      unlink(filename_p);
+      rb_raise(rb_eArgError, &quot;tmp_initialize: unlink: expected a symbol in [ :now, :auto, :no ] &quot;);
+    }
+  }
+
+  return obj;
+}</pre>
+    </td>
+  </tr>
+</table>
+</div>
+  
+</div>
+
+
+  <div id="class_method_details" class="method_details_list">
+    <h2>Class Method Details</h2>
+
+    
+      <div class="method_details first">
+  <h3 class="signature first" id="exec-class_method">
+  
+    .<strong>exec</strong>(path, args = nil)  &#x21d2; <tt>Integer</tt> 
+  
+
+  
+
+  
+</h3><div class="docstring">
+  <div class="discussion">
+    
+
+  </div>
+</div>
+<div class="tags">
+  
+  <div class="docstring">
+  <div class="discussion">
+    <p>Odd inclusion: Was playing and left this here. I need to remove it.
+Forks and calls system exec, passing in the path and arguments given.</p>
+
+  </div>
+</div>
+<div class="tags">
+  <p class="tag_title">Parameters:</p>
+<ul class="param">
+  
+    <li>
+      
+        <span class='name'>path</span>
+      
+      
+        <span class='type'>(<tt>String</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>program to exec</p></div>
+      
+    </li>
+  
+    <li>
+      
+        <span class='name'>args</span>
+      
+      
+        <span class='type'>(<tt>Array&lt;#<span class='object_link'><a href="#to_s-instance_method" title="TmpFileMod::TmpFile#to_s (method)">to_s</a></span>&gt;</tt>)</span>
+      
+      
+        <em class="default">(defaults to: <tt>nil</tt>)</em>
+      
+      
+        &mdash;
+        <div class='inline'><p>command line args for program.</p></div>
+      
+    </li>
+  
+</ul>
+
+<p class="tag_title">Returns:</p>
+<ul class="return">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>Integer</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>Return code from the forked/exec'd child</p></div>
+      
+    </li>
+  
+</ul>
+<p class="tag_title">Raises:</p>
+<ul class="raise">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>rb_eRuntimeError</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>fork, exec or wait calls returned an error</p></div>
+      
+    </li>
+  
+</ul>
+
+</div>
+
+
+</div><table class="source_code">
+  <tr>
+    <td>
+      <pre class="lines">
+
+
+668
+669
+670
+671
+672
+673
+674
+675
+676
+677
+678
+679
+680
+681
+682
+683
+684
+685
+686
+687
+688
+689
+690
+691
+692
+693
+694
+695
+696
+697
+698
+699
+700
+701
+702
+703
+704
+705</pre>
+    </td>
+    <td>
+      <pre class="code"><span class="info file"># File 'ext/tmpfile/tmpfile.c', line 668</span>
+
+static VALUE tmp_exec(int argc, VALUE *argv, VALUE obj)
+{
+char **exec_argv;
+int i;
+int status = 0;
+int pid;
+int error;
+VALUE tmp;
+
+  if(argc == 0)
+        rb_raise(rb_eRuntimeError, &quot;tmp_exec: %s&quot;, &quot;Need arguments!&quot;);
+
+  exec_argv = calloc(argc + 1, sizeof(char *));
+  for(i = 0; i &lt; argc; i++)
+  { if(TYPE(argv[i]) == T_STRING)
+      exec_argv[i] = StringValuePtr(argv[i]);
+    else
+    { tmp = rb_funcall( argv[i],  rb_intern(&quot;to_s&quot;),  0 ) ;
+      exec_argv[i] = StringValuePtr(tmp);
+    }
+  }
+  exec_argv[i] = NULL;
+
+  if((pid = fork()) == 0) //child
+    execv(exec_argv[0], exec_argv);
+  else if(pid == -1) //failed
+    rb_raise(rb_eRuntimeError, &quot;tmp_exec.exec %s&quot;, strerror(errno)); //need to change error type.
+  else //Parent
+  { int count = 0;
+    while((error = wait(&amp;status)) == -1 &amp;&amp; errno == EINTR &amp;&amp; count &lt; 4) count++ ;
+    if(error == -1)
+      rb_raise(rb_eRuntimeError, &quot;tmp_exec: %s&quot;, strerror(errno)); //need to change error type.
+  }
+  if(exec_argv != NULL)
+          free(exec_argv);
+
+  return INT2FIX(status);
+}</pre>
+    </td>
+  </tr>
+</table>
+</div>
+    
+      <div class="method_details ">
+  <h3 class="signature " id="open-class_method">
+  
+    .<strong>open</strong>(filename, flags) {|Tmpfile| ... } &#x21d2; <tt>Tmpfile</tt> 
+  
+
+  
+
+  
+</h3><div class="docstring">
+  <div class="discussion">
+    
+
+  </div>
+</div>
+<div class="tags">
+  
+  <div class="docstring">
+  <div class="discussion">
+    <p>Class method: Tmpfile.new(args), yield tf, Tmpfile.close(tf).
+Equivalent to Tmpfile.new, if no block is given</p>
+
+  </div>
+</div>
+<div class="tags">
+  <p class="tag_title">Parameters:</p>
+<ul class="param">
+  
+    <li>
+      
+        <span class='name'>filename</span>
+      
+      
+        <span class='type'>(<tt>String</tt>)</span>
+      
+      
+      
+    </li>
+  
+    <li>
+      
+        <span class='name'>flags</span>
+      
+      
+        <span class='type'>(<tt>String</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>r,w,a,r+,w+,a+ (see fopen flags)</p></div>
+      
+    </li>
+  
+</ul>
+
+<p class="tag_title">Yields:</p>
+<ul class="yield">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>Tmpfile</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>tf</p></div>
+      
+    </li>
+  
+</ul>
+<p class="tag_title">Returns:</p>
+<ul class="return">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>Tmpfile</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>tf</p></div>
+      
+    </li>
+  
+</ul>
+<p class="tag_title">Raises:</p>
+<ul class="raise">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>rb_eArgError</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>File error on open.</p></div>
+      
+    </li>
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>rb_eTypeError</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>filename or flags not a String</p></div>
+      
+    </li>
+  
+</ul>
+
+</div>
+
+
+</div><table class="source_code">
+  <tr>
+    <td>
+      <pre class="lines">
+
+
+170
+171
+172
+173
+174
+175
+176
+177
+178
+179</pre>
+    </td>
+    <td>
+      <pre class="code"><span class="info file"># File 'ext/tmpfile/tmpfile.c', line 170</span>
+
+static VALUE tmp_open(int argc, VALUE *argv, VALUE obj)
+{
+VALUE nobj = rb_class_new_instance( argc, argv, obj); //new instance of this class.
+
+  if(rb_block_given_p()) //if we have a block.
+  { rb_yield(nobj);
+    tmp_close(nobj);
+  }
+  return nobj;
+}</pre>
+    </td>
+  </tr>
+</table>
+</div>
+    
+  </div>
+
+  <div id="instance_method_details" class="method_details_list">
+    <h2>Instance Method Details</h2>
+
+    
+      <div class="method_details first">
+  <h3 class="signature first" id="auto_unlink-instance_method">
+  
+    #<strong>auto_unlink</strong>(tf)  &#x21d2; <tt>Tmpfile</tt> 
+  
+
+  
+
+  
+</h3><div class="docstring">
+  <div class="discussion">
+    
+
+  </div>
+</div>
+<div class="tags">
+  
+  <div class="docstring">
+  <div class="discussion">
+    <p>We delete the file directory entry on close</p>
+
+  </div>
+</div>
+<div class="tags">
+  
+<p class="tag_title">Returns:</p>
+<ul class="return">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>Tmpfile</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>tf</p></div>
+      
+    </li>
+  
+</ul>
+
+</div>
+
+
+</div><table class="source_code">
+  <tr>
+    <td>
+      <pre class="lines">
+
+
+569
+570
+571
+572
+573
+574
+575
+576
+577
+578
+579
+580</pre>
+    </td>
+    <td>
+      <pre class="code"><span class="info file"># File 'ext/tmpfile/tmpfile.c', line 569</span>
+
+static VALUE tmp_set_unlink(VALUE obj)
+{
+  Tmpfile *tf;
+
+  // Data_Get_Struct(obj, Tmpfile, tf);
+  TypedData_Get_Struct(obj, Tmpfile, &amp;tmp_type, tf); // Newer form of Data_Get_Struct
+  if(tf-&gt;no_unlink == -1)
+    rb_raise(rb_eRuntimeError, &quot;no_unlink: File has already been deleted!&quot;); //need to change error type.
+
+  tf-&gt;no_unlink = 0; // i.e. we do want to unlink on close
+  return obj;
+}</pre>
+    </td>
+  </tr>
+</table>
+</div>
+    
+      <div class="method_details ">
+  <h3 class="signature " id="close-instance_method">
+  
+    #<strong>close</strong>(tf)  &#x21d2; <tt>Tmpfile</tt> 
+  
+
+  
+
+  
+</h3><div class="docstring">
+  <div class="discussion">
+    
+
+  </div>
+</div>
+<div class="tags">
+  
+  <div class="docstring">
+  <div class="discussion">
+    <p>Close an open tf file</p>
+
+  </div>
+</div>
+<div class="tags">
+  
+<p class="tag_title">Returns:</p>
+<ul class="return">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>Tmpfile</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>tf</p></div>
+      
+    </li>
+  
+</ul>
+
+</div>
+
+
+</div><table class="source_code">
+  <tr>
+    <td>
+      <pre class="lines">
+
+
+143
+144
+145
+146
+147
+148
+149
+150
+151
+152
+153
+154
+155
+156
+157</pre>
+    </td>
+    <td>
+      <pre class="code"><span class="info file"># File 'ext/tmpfile/tmpfile.c', line 143</span>
+
+static VALUE tmp_close(VALUE obj)
+{
+Tmpfile *tf;
+
+  // Data_Get_Struct(obj, Tmpfile, tf);
+  TypedData_Get_Struct(obj, Tmpfile, &amp;tmp_type, tf); // Newer form of Data_Get_Struct
+  if(tf-&gt;fp != NULL)
+  {
+    fclose(tf-&gt;fp); //close the file
+    tf-&gt;fp = NULL;
+    if(tf-&gt;no_unlink == 0)
+      tmp_unlink(obj); //remove the file from disk
+  }
+  return obj;
+}</pre>
+    </td>
+  </tr>
+</table>
+</div>
+    
+      <div class="method_details ">
+  <h3 class="signature " id="each_line-instance_method">
+  
+    #<strong>each_line</strong>(tf) {|String| ... } &#x21d2; <tt>Tmpfile</tt> 
+  
+
+  
+
+  
+</h3><div class="docstring">
+  <div class="discussion">
+    
+
+  </div>
+</div>
+<div class="tags">
+  
+  <div class="docstring">
+  <div class="discussion">
+    <p>Read each line from a file. Max line size is 8192.</p>
+
+  </div>
+</div>
+<div class="tags">
+  <p class="tag_title">Parameters:</p>
+<ul class="param">
+  
+    <li>
+      
+        <span class='name'>tf</span>
+      
+      
+        <span class='type'>(<tt>Tmpfile</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>Tmpfile file pointer</p></div>
+      
+    </li>
+  
+</ul>
+
+<p class="tag_title">Yields:</p>
+<ul class="yield">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>String</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>each line of the file</p></div>
+      
+    </li>
+  
+</ul>
+<p class="tag_title">Returns:</p>
+<ul class="return">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>Tmpfile</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>tf</p></div>
+      
+    </li>
+  
+</ul>
+<p class="tag_title">Raises:</p>
+<ul class="raise">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>rb_eRuntimeError</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>if tf.fp is not open, has an io error, or no block given</p></div>
+      
+    </li>
+  
+</ul>
+
+</div>
+
+
+</div><table class="source_code">
+  <tr>
+    <td>
+      <pre class="lines">
+
+
+189
+190
+191
+192
+193
+194
+195
+196
+197
+198
+199
+200
+201
+202
+203
+204
+205
+206
+207
+208
+209
+210
+211
+212
+213</pre>
+    </td>
+    <td>
+      <pre class="code"><span class="info file"># File 'ext/tmpfile/tmpfile.c', line 189</span>
+
+static VALUE tmp_each_line(VALUE obj)
+{
+  Tmpfile *tf;
+  char buffer[8196];
+
+  // Data_Get_Struct(obj, Tmpfile, tf);
+  TypedData_Get_Struct(obj, Tmpfile, &amp;tmp_type, tf); // Newer form of Data_Get_Struct
+
+
+  if(tf-&gt;fp == NULL)
+    rb_raise(rb_eRuntimeError, &quot;tmp_each_line: File not open!&quot;); //need to change error type.
+
+  if(rb_block_given_p()) //if we have a block.
+  {
+    while(fgets(buffer,8192,tf-&gt;fp) != NULL) //read the next line.
+      rb_yield(rb_str_new2(buffer)); //pass that line to the block.
+    //we should have EOF.
+    if(feof(tf-&gt;fp) == 0) //Then we had an io error, rather than eof.
+      rb_raise(rb_eRuntimeError, &quot;tmp_each_line: %s&quot;, strerror(errno)); //need to change error type.
+  }
+  else
+    rb_raise(rb_eRuntimeError, &quot;tmp_each_line: no block given&quot;); //need to change error type.
+
+  return obj; //return ourselves.
+}</pre>
+    </td>
+  </tr>
+</table>
+</div>
+    
+      <div class="method_details ">
+  <h3 class="signature " id="eof?-instance_method">
+  
+    #<strong>eof?</strong>(tf)  &#x21d2; <tt>Boolean</tt> 
+  
+
+  
+
+  
+</h3><div class="docstring">
+  <div class="discussion">
+    
+
+  </div>
+</div>
+<div class="tags">
+  
+  <div class="docstring">
+  <div class="discussion">
+    <p>Is the eof flag set.
+It wont be, if we just did a seek to the eof.</p>
+
+  </div>
+</div>
+<div class="tags">
+  
+<p class="tag_title">Returns:</p>
+<ul class="return">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>Boolean</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>returns true if we just read past the last byte</p></div>
+      
+    </li>
+  
+</ul>
+<p class="tag_title">Raises:</p>
+<ul class="raise">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>rb_eRuntimeError</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>if tf.fp is not open, has an io error</p></div>
+      
+    </li>
+  
+</ul>
+
+</div>
+
+
+</div><table class="source_code">
+  <tr>
+    <td>
+      <pre class="lines">
+
+
+534
+535
+536
+537
+538
+539
+540
+541
+542
+543
+544</pre>
+    </td>
+    <td>
+      <pre class="code"><span class="info file"># File 'ext/tmpfile/tmpfile.c', line 534</span>
+
+static VALUE tmp_eof(VALUE obj)
+{
+  Tmpfile *tf;
+
+  // Data_Get_Struct(obj, Tmpfile, tf);
+  TypedData_Get_Struct(obj, Tmpfile, &amp;tmp_type, tf); // Newer form of Data_Get_Struct
+  if(tf-&gt;fp == NULL)
+    rb_raise(rb_eRuntimeError, &quot;tmp_flush: File not open!&quot;); //need to change error type.
+
+  return feof(tf-&gt;fp) == 0 ? Qfalse : Qtrue ;
+}</pre>
+    </td>
+  </tr>
+</table>
+</div>
+    
+      <div class="method_details ">
+  <h3 class="signature " id="flush-instance_method">
+  
+    #<strong>flush</strong>(tf)  &#x21d2; <tt>Tmpfile</tt> 
+  
+
+  
+
+  
+</h3><div class="docstring">
+  <div class="discussion">
+    
+
+  </div>
+</div>
+<div class="tags">
+  
+  <div class="docstring">
+  <div class="discussion">
+    <p>Ensure buffered output has been writen to the file</p>
+
+  </div>
+</div>
+<div class="tags">
+  
+<p class="tag_title">Returns:</p>
+<ul class="return">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>Tmpfile</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>tf</p></div>
+      
+    </li>
+  
+</ul>
+<p class="tag_title">Raises:</p>
+<ul class="raise">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>rb_eRuntimeError</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>if tf.fp is not open, has an io error</p></div>
+      
+    </li>
+  
+</ul>
+
+</div>
+
+
+</div><table class="source_code">
+  <tr>
+    <td>
+      <pre class="lines">
+
+
+513
+514
+515
+516
+517
+518
+519
+520
+521
+522
+523
+524
+525</pre>
+    </td>
+    <td>
+      <pre class="code"><span class="info file"># File 'ext/tmpfile/tmpfile.c', line 513</span>
+
+static VALUE tmp_flush(VALUE obj)
+{
+  Tmpfile *tf;
+
+  // Data_Get_Struct(obj, Tmpfile, tf);
+  TypedData_Get_Struct(obj, Tmpfile, &amp;tmp_type, tf); // Newer form of Data_Get_Struct
+  if(tf-&gt;fp == NULL)
+    rb_raise(rb_eRuntimeError, &quot;tmp_flush: File not open!&quot;); //need to change error type.
+
+  if(fflush(tf-&gt;fp)  == -1)
+    rb_raise(rb_eRuntimeError, &quot;tmp_flush.flush: %s&quot;, strerror(errno));
+  return obj;
+}</pre>
+    </td>
+  </tr>
+</table>
+</div>
+    
+      <div class="method_details ">
+  <h3 class="signature " id="ftell-instance_method">
+  
+    #<strong>ftell</strong>(tf)  &#x21d2; <tt>Integer</tt> 
+  
+
+  
+
+  
+</h3><div class="docstring">
+  <div class="discussion">
+    
+
+  </div>
+</div>
+<div class="tags">
+  
+  <div class="docstring">
+  <div class="discussion">
+    <p>File pointer position in bytes (maximum is the files size).</p>
+
+  </div>
+</div>
+<div class="tags">
+  
+<p class="tag_title">Returns:</p>
+<ul class="return">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>Integer</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>returns the file descriptor position</p></div>
+      
+    </li>
+  
+</ul>
+<p class="tag_title">Raises:</p>
+<ul class="raise">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>rb_eRuntimeError</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>if tf.fp is not open, has an io error</p></div>
+      
+    </li>
+  
+</ul>
+
+</div>
+
+
+</div><table class="source_code">
+  <tr>
+    <td>
+      <pre class="lines">
+
+
+492
+493
+494
+495
+496
+497
+498
+499
+500
+501
+502
+503
+504
+505</pre>
+    </td>
+    <td>
+      <pre class="code"><span class="info file"># File 'ext/tmpfile/tmpfile.c', line 492</span>
+
+static VALUE tmp_ftell(VALUE obj)
+{
+  Tmpfile *tf;
+  long pos;
+
+  //Data_Get_Struct(obj, Tmpfile, tf);
+  TypedData_Get_Struct(obj, Tmpfile, &amp;tmp_type, tf); // Newer form of Data_Get_Struct
+  if(tf-&gt;fp == NULL)
+    rb_raise(rb_eRuntimeError, &quot;tmp_ftell: File not open!&quot;); //need to change error type.
+
+  if((pos = ftell(tf-&gt;fp)) == -1)  //go to the end of the file.
+    rb_raise(rb_eRuntimeError, &quot;tmp_ftell %s&quot;, strerror(errno));
+  return INT2FIX(pos);
+}</pre>
+    </td>
+  </tr>
+</table>
+</div>
+    
+      <div class="method_details ">
+  <h3 class="signature " id="getc-instance_method">
+  
+    #<strong>getc</strong>(tf)  &#x21d2; <tt>Integer|nil</tt> 
+  
+
+  
+
+  
+</h3><div class="docstring">
+  <div class="discussion">
+    
+
+  </div>
+</div>
+<div class="tags">
+  
+  <div class="docstring">
+  <div class="discussion">
+    <p>Read a single byte.</p>
+
+  </div>
+</div>
+<div class="tags">
+  <p class="tag_title">Parameters:</p>
+<ul class="param">
+  
+    <li>
+      
+        <span class='name'>tf</span>
+      
+      
+        <span class='type'>(<tt>Tmpfile</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>Tmpfile file pointer</p></div>
+      
+    </li>
+  
+</ul>
+
+<p class="tag_title">Returns:</p>
+<ul class="return">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>Integer|nil</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>Read char [0..0xFF] | nil if EOF</p></div>
+      
+    </li>
+  
+</ul>
+<p class="tag_title">Raises:</p>
+<ul class="raise">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>rb_eRuntimeError</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>if tf.fp is not open, has an io error</p></div>
+      
+    </li>
+  
+</ul>
+
+</div>
+
+
+</div><table class="source_code">
+  <tr>
+    <td>
+      <pre class="lines">
+
+
+250
+251
+252
+253
+254
+255
+256
+257
+258
+259
+260
+261
+262
+263
+264
+265
+266
+267
+268
+269</pre>
+    </td>
+    <td>
+      <pre class="code"><span class="info file"># File 'ext/tmpfile/tmpfile.c', line 250</span>
+
+static VALUE tmp_getc(VALUE obj)
+{
+  Tmpfile *tf;
+  int c;        // Read into int, so we can tell -1 from 0xFF
+
+    // Data_Get_Struct(obj, Tmpfile, tf);
+  TypedData_Get_Struct(obj, Tmpfile, &amp;tmp_type, tf); // Newer form of Data_Get_Struct
+
+  if(tf-&gt;fp == NULL)
+    rb_raise(rb_eRuntimeError, &quot;tmp_getc: File not open!&quot;); //need to change error type.
+
+  if ((c = fgetc(tf-&gt;fp)) == EOF) // read the next byte.
+  {
+    if(feof(tf-&gt;fp) == 0) //Then we had an io error, rather than eof.
+      rb_raise(rb_eRuntimeError, &quot;tmp_getc: %s&quot;, strerror(errno)); //need to change error type.
+    else
+      return Qnil; //nothing more to read.
+  }
+  return INT2FIX((uint8_t) c); // Returns Ruby Integer 255
+}</pre>
+    </td>
+  </tr>
+</table>
+</div>
+    
+      <div class="method_details ">
+  <h3 class="signature " id="gets-instance_method">
+  
+    #<strong>gets</strong>(tf)  &#x21d2; <tt>String|nil</tt> 
+  
+
+  
+
+  
+</h3><div class="docstring">
+  <div class="discussion">
+    
+
+  </div>
+</div>
+<div class="tags">
+  
+  <div class="docstring">
+  <div class="discussion">
+    <p>Read a line. Max line size is 8192.</p>
+
+  </div>
+</div>
+<div class="tags">
+  <p class="tag_title">Parameters:</p>
+<ul class="param">
+  
+    <li>
+      
+        <span class='name'>tf</span>
+      
+      
+        <span class='type'>(<tt>Tmpfile</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>Tmpfile file pointer</p></div>
+      
+    </li>
+  
+</ul>
+
+<p class="tag_title">Returns:</p>
+<ul class="return">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>String|nil</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>Read buffer | nil if EOF</p></div>
+      
+    </li>
+  
+</ul>
+<p class="tag_title">Raises:</p>
+<ul class="raise">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>rb_eRuntimeError</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>if tf.fp is not open, has an io error</p></div>
+      
+    </li>
+  
+</ul>
+
+</div>
+
+
+</div><table class="source_code">
+  <tr>
+    <td>
+      <pre class="lines">
+
+
+222
+223
+224
+225
+226
+227
+228
+229
+230
+231
+232
+233
+234
+235
+236
+237
+238
+239
+240
+241</pre>
+    </td>
+    <td>
+      <pre class="code"><span class="info file"># File 'ext/tmpfile/tmpfile.c', line 222</span>
+
+static VALUE tmp_gets(VALUE obj)
+{
+  Tmpfile *tf;
+  char buffer[8194];
+
+  // Data_Get_Struct(obj, Tmpfile, tf);
+  TypedData_Get_Struct(obj, Tmpfile, &amp;tmp_type, tf); // Newer form of Data_Get_Struct
+
+  if(tf-&gt;fp == NULL)
+    rb_raise(rb_eRuntimeError, &quot;tmp_gets: File not open!&quot;); //need to change error type.
+
+  if(fgets(buffer,8192,tf-&gt;fp) == NULL) //read the next line.
+  {
+    if(feof(tf-&gt;fp) == 0) //Then we had an io error, rather than eof.
+      rb_raise(rb_eRuntimeError, &quot;tmp_gets: %s&quot;, strerror(errno)); //need to change error type.
+    else
+      return Qnil; //nothing more to read.
+  }
+  return rb_str_new2(buffer); //return the string we just read.
+}</pre>
+    </td>
+  </tr>
+</table>
+</div>
+    
+      <div class="method_details ">
+  <h3 class="signature " id="no_unlink-instance_method">
+  
+    #<strong>no_unlink</strong>(tf)  &#x21d2; <tt>Tmpfile</tt> 
+  
+
+  
+
+  
+</h3><div class="docstring">
+  <div class="discussion">
+    
+
+  </div>
+</div>
+<div class="tags">
+  
+  <div class="docstring">
+  <div class="discussion">
+    <p>We don't delete the file directory entry on close.</p>
+
+  </div>
+</div>
+<div class="tags">
+  
+<p class="tag_title">Returns:</p>
+<ul class="return">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>Tmpfile</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>tf</p></div>
+      
+    </li>
+  
+</ul>
+
+</div>
+
+
+</div><table class="source_code">
+  <tr>
+    <td>
+      <pre class="lines">
+
+
+551
+552
+553
+554
+555
+556
+557
+558
+559
+560
+561
+562</pre>
+    </td>
+    <td>
+      <pre class="code"><span class="info file"># File 'ext/tmpfile/tmpfile.c', line 551</span>
+
+static VALUE tmp_set_no_unlink(VALUE obj)
+{
+  Tmpfile *tf;
+
+  // Data_Get_Struct(obj, Tmpfile, tf);
+  TypedData_Get_Struct(obj, Tmpfile, &amp;tmp_type, tf); // Newer form of Data_Get_Struct
+  if(tf-&gt;no_unlink == -1)
+    rb_raise(rb_eRuntimeError, &quot;no_unlink: File has already been deleted!&quot;); //need to change error type.
+
+  tf-&gt;no_unlink = 1; // i.e. we do want to unlink on close
+  return obj;
+}</pre>
+    </td>
+  </tr>
+</table>
+</div>
+    
+      <div class="method_details ">
+  <h3 class="signature " id="print-instance_method">
+  
+    #<strong>print</strong>(tf, strings)  &#x21d2; <tt>Tmpfile</tt> 
+  
+
+  
+
+  
+</h3><div class="docstring">
+  <div class="discussion">
+    
+
+  </div>
+</div>
+<div class="tags">
+  
+  <div class="docstring">
+  <div class="discussion">
+    <p>Mimic Ruby print.</p>
+
+  </div>
+</div>
+<div class="tags">
+  <p class="tag_title">Parameters:</p>
+<ul class="param">
+  
+    <li>
+      
+        <span class='name'>tf</span>
+      
+      
+        <span class='type'>(<tt>Tmpfile</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>Tmpfile file pointer</p></div>
+      
+    </li>
+  
+    <li>
+      
+        <span class='name'>strings</span>
+      
+      
+        <span class='type'>(<tt>Array&lt;#<span class='object_link'><a href="#to_s-instance_method" title="TmpFileMod::TmpFile#to_s (method)">to_s</a></span>&gt;</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>Strings to output</p></div>
+      
+    </li>
+  
+</ul>
+
+<p class="tag_title">Returns:</p>
+<ul class="return">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>Tmpfile</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>tf</p></div>
+      
+    </li>
+  
+</ul>
+<p class="tag_title">Raises:</p>
+<ul class="raise">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>rb_eRuntimeError</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>if tf.fp is not open, has an io error</p></div>
+      
+    </li>
+  
+</ul>
+
+</div>
+
+
+</div><table class="source_code">
+  <tr>
+    <td>
+      <pre class="lines">
+
+
+363
+364
+365
+366
+367
+368
+369
+370
+371
+372
+373
+374
+375
+376
+377
+378
+379
+380
+381
+382
+383
+384
+385
+386
+387
+388
+389
+390
+391
+392</pre>
+    </td>
+    <td>
+      <pre class="code"><span class="info file"># File 'ext/tmpfile/tmpfile.c', line 363</span>
+
+static VALUE tmp_print(int argc, VALUE *argv, VALUE obj)
+{
+  Tmpfile *tf;
+  int i;
+  VALUE tmp;
+
+  // Data_Get_Struct(obj, Tmpfile, tf);
+  TypedData_Get_Struct(obj, Tmpfile, &amp;tmp_type, tf); // Newer form of Data_Get_Struct
+
+  if(tf-&gt;fp == NULL)
+    rb_raise(rb_eRuntimeError, &quot;tmp_print: File not open!&quot;); //need to change error type.
+
+  for(i = 0; i &lt; argc; i++)
+  {
+    char *s;
+
+    if(TYPE(argv[i]) == T_STRING)
+      s = StringValuePtr(argv[i]);
+    else
+    { tmp = rb_funcall( argv[i],  rb_intern(&quot;to_s&quot;),  0 );
+      s = StringValuePtr(tmp);
+    }
+
+    //only output if the string isn&#39;t empty.
+    if(s[0] != &#39;\0&#39; &amp;&amp; fputs(s, tf-&gt;fp) == EOF)
+      rb_raise(rb_eRuntimeError, &quot;tmp_print: %s&quot;, strerror(errno)); //need to change error type.
+  }
+
+  return obj;
+}</pre>
+    </td>
+  </tr>
+</table>
+</div>
+    
+      <div class="method_details ">
+  <h3 class="signature " id="putc-instance_method">
+  
+    #<strong>putc</strong>(tf, byte)  &#x21d2; <tt>Integer</tt> 
+  
+
+  
+
+  
+</h3><div class="docstring">
+  <div class="discussion">
+    
+
+  </div>
+</div>
+<div class="tags">
+  
+  <div class="docstring">
+  <div class="discussion">
+    <p>Write a single byte the open File.
+Unlike puts, it outputs nothing when no strings are passed in.</p>
+
+  </div>
+</div>
+<div class="tags">
+  <p class="tag_title">Parameters:</p>
+<ul class="param">
+  
+    <li>
+      
+        <span class='name'>tf</span>
+      
+      
+        <span class='type'>(<tt>Tmpfile</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>Tmpfile file pointer</p></div>
+      
+    </li>
+  
+    <li>
+      
+        <span class='name'>byte</span>
+      
+      
+        <span class='type'>(<tt>String|Numeric</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>Uses first byte or Numeric &amp; 0xFF</p></div>
+      
+    </li>
+  
+</ul>
+
+<p class="tag_title">Returns:</p>
+<ul class="return">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>Integer</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>The byte we wrote</p></div>
+      
+    </li>
+  
+</ul>
+<p class="tag_title">Raises:</p>
+<ul class="raise">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>rb_eRuntimeError</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>if tf.fp is not open, has an io error</p></div>
+      
+    </li>
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>rb_eArgError</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>if not given a String | Numeric argument</p></div>
+      
+    </li>
+  
+</ul>
+
+</div>
+
+
+</div><table class="source_code">
+  <tr>
+    <td>
+      <pre class="lines">
+
+
+326
+327
+328
+329
+330
+331
+332
+333
+334
+335
+336
+337
+338
+339
+340
+341
+342
+343
+344
+345
+346
+347
+348
+349
+350
+351
+352
+353</pre>
+    </td>
+    <td>
+      <pre class="code"><span class="info file"># File 'ext/tmpfile/tmpfile.c', line 326</span>
+
+static VALUE tmp_putc(VALUE obj, VALUE arg)
+{
+  Tmpfile *tf;
+  uint8_t first_byte;
+
+  // Data_Get_Struct(obj, Tmpfile, tf);
+  TypedData_Get_Struct(obj, Tmpfile, &amp;tmp_type, tf); // Newer form of Data_Get_Struct
+
+  if(tf-&gt;fp == NULL)
+    rb_raise(rb_eRuntimeError, &quot;tmp_putc: File not open!&quot;); //need to change error type.
+
+  if (RB_TYPE_P(arg, T_STRING)) {
+      if (RSTRING_LEN(arg) == 0) {
+          rb_raise(rb_eArgError, &quot;tmp_putc: string cannot be empty&quot;);
+      }
+      first_byte = (uint8_t)RSTRING_PTR(arg)[0];
+  } else if (rb_obj_is_kind_of(arg, rb_cNumeric)) {
+      // Converts Integer/Float/Numeric to an integer and takes the least significant byte
+      first_byte = (uint8_t)(NUM2ULONG(arg) &amp; 0xFF);
+  } else {
+      rb_raise(rb_eTypeError, &quot;tmp_putc: expected String or Numeric&quot;);
+  }
+
+  if (putc(first_byte, tf-&gt;fp) == EOF)
+    rb_raise(rb_eRuntimeError, &quot;tmp_putc: %s&quot;, strerror(errno)); //need to change error type.
+
+  return INT2FIX(first_byte);
+}</pre>
+    </td>
+  </tr>
+</table>
+</div>
+    
+      <div class="method_details ">
+  <h3 class="signature " id="puts-instance_method">
+  
+    #<strong>puts</strong>(tf, strings)  &#x21d2; <tt>Tmpfile</tt> 
+  
+
+  
+
+  
+</h3><div class="docstring">
+  <div class="discussion">
+    
+
+  </div>
+</div>
+<div class="tags">
+  
+  <div class="docstring">
+  <div class="discussion">
+    <p>Mimic Ruby puts, adding a '\n' if a string doesn't have one.
+Unlike puts, it outputs nothing when no strings are passed in.</p>
+
+  </div>
+</div>
+<div class="tags">
+  <p class="tag_title">Parameters:</p>
+<ul class="param">
+  
+    <li>
+      
+        <span class='name'>tf</span>
+      
+      
+        <span class='type'>(<tt>Tmpfile</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>Tmpfile file pointer</p></div>
+      
+    </li>
+  
+    <li>
+      
+        <span class='name'>strings</span>
+      
+      
+        <span class='type'>(<tt>Array&lt;#<span class='object_link'><a href="#to_s-instance_method" title="TmpFileMod::TmpFile#to_s (method)">to_s</a></span>&gt;</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>Strings to output</p></div>
+      
+    </li>
+  
+</ul>
+
+<p class="tag_title">Returns:</p>
+<ul class="return">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>Tmpfile</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>tf</p></div>
+      
+    </li>
+  
+</ul>
+<p class="tag_title">Raises:</p>
+<ul class="raise">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>rb_eRuntimeError</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>if tf.fp is not open, has an io error</p></div>
+      
+    </li>
+  
+</ul>
+
+</div>
+
+
+</div><table class="source_code">
+  <tr>
+    <td>
+      <pre class="lines">
+
+
+280
+281
+282
+283
+284
+285
+286
+287
+288
+289
+290
+291
+292
+293
+294
+295
+296
+297
+298
+299
+300
+301
+302
+303
+304
+305
+306
+307
+308
+309
+310
+311
+312
+313
+314</pre>
+    </td>
+    <td>
+      <pre class="code"><span class="info file"># File 'ext/tmpfile/tmpfile.c', line 280</span>
+
+static VALUE tmp_puts(int argc, VALUE *argv, VALUE obj)
+{
+  Tmpfile *tf;
+  int i;
+  VALUE tmp;
+
+  // Data_Get_Struct(obj, Tmpfile, tf);
+  TypedData_Get_Struct(obj, Tmpfile, &amp;tmp_type, tf); // Newer form of Data_Get_Struct
+
+  if(tf-&gt;fp == NULL)
+    rb_raise(rb_eRuntimeError, &quot;tmp_puts: File not open!&quot;); //need to change error type.
+
+  for(i = 0; i &lt; argc; i++)
+  {
+    char *s;
+    int l;
+
+    if(TYPE(argv[i]) == T_STRING)
+      s = StringValuePtr(argv[i]);
+    else
+    { tmp = rb_funcall( argv[i],  rb_intern(&quot;to_s&quot;),  0 );
+      s = StringValuePtr(tmp);
+    }
+
+    l = (int)strlen(s);
+    //only output if the string isn&#39;t empty.
+    if(l &amp;&amp; fputs(s, tf-&gt;fp) == EOF)
+      rb_raise(rb_eRuntimeError, &quot;tmp_puts: %s&quot;, strerror(errno)); //need to change error type.
+    //Add a new line char if the string didn&#39;t end in one.
+    if(l &amp;&amp; s[l-1] != &#39;\n&#39; &amp;&amp; fputs(&quot;\n&quot;, tf-&gt;fp) == EOF)
+      rb_raise(rb_eRuntimeError, &quot;tmp_puts: %s&quot;, strerror(errno)); //need to change error type.
+  }
+
+  return obj;
+}</pre>
+    </td>
+  </tr>
+</table>
+</div>
+    
+      <div class="method_details ">
+  <h3 class="signature " id="rewind-instance_method">
+  
+    #<strong>rewind</strong>(tf, byte = nil)  &#x21d2; <tt>Tmpfile</tt> 
+  
+
+  
+
+  
+</h3><div class="docstring">
+  <div class="discussion">
+    
+
+  </div>
+</div>
+<div class="tags">
+  
+  <div class="docstring">
+  <div class="discussion">
+    <p>Go to the begining of the file, unless byte is given.
+If byte is given, then this is equivalent to seek(tf, -byte, I0:::SEEK_CUR)</p>
+
+  </div>
+</div>
+<div class="tags">
+  <p class="tag_title">Parameters:</p>
+<ul class="param">
+  
+    <li>
+      
+        <span class='name'>tf</span>
+      
+      
+        <span class='type'>(<tt>Tmpfile</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>Tmpfile file pointer</p></div>
+      
+    </li>
+  
+    <li>
+      
+        <span class='name'>byte</span>
+      
+      
+        <span class='type'>(<tt>Integer|nil</tt>)</span>
+      
+      
+        <em class="default">(defaults to: <tt>nil</tt>)</em>
+      
+      
+        &mdash;
+        <div class='inline'><p>destination byte offset from Current position</p></div>
+      
+    </li>
+  
+</ul>
+
+<p class="tag_title">Returns:</p>
+<ul class="return">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>Tmpfile</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>tf</p></div>
+      
+    </li>
+  
+</ul>
+<p class="tag_title">Raises:</p>
+<ul class="raise">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>rb_eRuntimeError</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>if tf.fp is not open, has an io error</p></div>
+      
+    </li>
+  
+</ul>
+
+</div>
+
+
+</div><table class="source_code">
+  <tr>
+    <td>
+      <pre class="lines">
+
+
+461
+462
+463
+464
+465
+466
+467
+468
+469
+470
+471
+472
+473
+474
+475
+476
+477
+478
+479
+480
+481
+482
+483
+484</pre>
+    </td>
+    <td>
+      <pre class="code"><span class="info file"># File 'ext/tmpfile/tmpfile.c', line 461</span>
+
+static VALUE tmp_rewind(int argc, VALUE *argv, VALUE obj)
+{
+  Tmpfile *tf;
+  VALUE nbytes;
+
+  // Data_Get_Struct(obj, Tmpfile, tf);
+  TypedData_Get_Struct(obj, Tmpfile, &amp;tmp_type, tf); // Newer form of Data_Get_Struct
+  if(tf-&gt;fp == NULL)
+    rb_raise(rb_eRuntimeError, &quot;tmp_rewind: File not open!&quot;); //need to change error type.
+
+  if(tf-&gt;fp != NULL){
+    if(argc == 0) {
+      if(fseek(tf-&gt;fp, 0, SEEK_SET) == -1)  //go back to the start of the file.
+        rb_raise(rb_eRuntimeError, &quot;tmp_rewind.rewind %s&quot;, strerror(errno));
+    }
+    else {
+      //rewind n bytes in the input stream.
+      rb_scan_args(argc, argv, &quot;10&quot;, &amp;nbytes); // 10 is 1 mandatory and 0 optional arguments
+      if(fseek(tf-&gt;fp, -NUM2INT(nbytes), SEEK_CUR) == -1)
+        rb_raise(rb_eRuntimeError, &quot;tmp_rewind.rewind %s&quot;, strerror(errno));
+    }
+  }
+  return obj;
+}</pre>
+    </td>
+  </tr>
+</table>
+</div>
+    
+      <div class="method_details ">
+  <h3 class="signature " id="seek-instance_method">
+  
+    #<strong>seek</strong>(tf, byte = 0, whence = IO::SEEK_SET)  &#x21d2; <tt>Tmpfile</tt> 
+  
+
+  
+
+  
+</h3><div class="docstring">
+  <div class="discussion">
+    
+
+  </div>
+</div>
+<div class="tags">
+  
+  <div class="docstring">
+  <div class="discussion">
+    <p>Go to a byte in the File (0 origin)</p>
+
+  </div>
+</div>
+<div class="tags">
+  <p class="tag_title">Parameters:</p>
+<ul class="param">
+  
+    <li>
+      
+        <span class='name'>tf</span>
+      
+      
+        <span class='type'>(<tt>Tmpfile</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>Tmpfile file pointer</p></div>
+      
+    </li>
+  
+    <li>
+      
+        <span class='name'>byte</span>
+      
+      
+        <span class='type'>(<tt>Integer</tt>)</span>
+      
+      
+        <em class="default">(defaults to: <tt>0</tt>)</em>
+      
+      
+        &mdash;
+        <div class='inline'><p>destination byte offset</p></div>
+      
+    </li>
+  
+    <li>
+      
+        <span class='name'>whence</span>
+      
+      
+        <span class='type'>(<tt>IO::SEEK_SET</tt>, <tt>IO::SEEK_CUR</tt>, <tt>IO::SEEK_END</tt>)</span>
+      
+      
+        <em class="default">(defaults to: <tt>IO::SEEK_SET</tt>)</em>
+      
+      
+        &mdash;
+        <div class='inline'><p>destination byte offset</p></div>
+      
+    </li>
+  
+</ul>
+
+<p class="tag_title">Returns:</p>
+<ul class="return">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>Tmpfile</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>tf</p></div>
+      
+    </li>
+  
+</ul>
+<p class="tag_title">Raises:</p>
+<ul class="raise">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>rb_eRuntimeError</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>if tf.fp is not open, has an io error</p></div>
+      
+    </li>
+  
+</ul>
+
+</div>
+
+
+</div><table class="source_code">
+  <tr>
+    <td>
+      <pre class="lines">
+
+
+403
+404
+405
+406
+407
+408
+409
+410
+411
+412
+413
+414
+415
+416
+417
+418
+419
+420
+421
+422
+423
+424
+425
+426
+427
+428
+429</pre>
+    </td>
+    <td>
+      <pre class="code"><span class="info file"># File 'ext/tmpfile/tmpfile.c', line 403</span>
+
+static VALUE tmp_seek(int argc, VALUE *argv, VALUE obj)
+{
+  Tmpfile *tf;
+  VALUE byte_arg;
+  VALUE whence_arg;
+  int whence;
+
+  // Data_Get_Struct(obj, Tmpfile, tf);
+  TypedData_Get_Struct(obj, Tmpfile, &amp;tmp_type, tf); // Newer form of Data_Get_Struct
+  if(tf-&gt;fp == NULL)
+    rb_raise(rb_eRuntimeError, &quot;tmp_seek: File not open!&quot;); //need to change error type.
+
+  if(tf-&gt;fp != NULL){
+    if(argc == 0) {
+      if(fseek(tf-&gt;fp, 0, SEEK_SET) == -1)  //go back to the start of the file.
+        rb_raise(rb_eRuntimeError, &quot;tmp_seek %s&quot;, strerror(errno));
+    }
+    else {
+      //rewind n bytes in the input stream.
+      rb_scan_args(argc, argv, &quot;11&quot;, &amp;byte_arg, &amp;whence_arg); // 10 is 1 mandatory and 0 optional arguments
+      whence = argc == 1 ? SEEK_SET : NUM2INT(whence_arg); // default to seeking to absolute position.
+      if(fseek(tf-&gt;fp, NUM2INT(byte_arg), whence) == -1)
+        rb_raise(rb_eRuntimeError, &quot;tmp_seek %s&quot;, strerror(errno));
+    }
+  }
+  return obj;
+}</pre>
+    </td>
+  </tr>
+</table>
+</div>
+    
+      <div class="method_details ">
+  <h3 class="signature " id="seek_end-instance_method">
+  
+    #<strong>seek_end</strong>(tf)  &#x21d2; <tt>Tmpfile</tt> 
+  
+
+  
+
+  
+</h3><div class="docstring">
+  <div class="discussion">
+    
+
+  </div>
+</div>
+<div class="tags">
+  
+  <div class="docstring">
+  <div class="discussion">
+    <p>Go to the end of the file</p>
+
+  </div>
+</div>
+<div class="tags">
+  <p class="tag_title">Parameters:</p>
+<ul class="param">
+  
+    <li>
+      
+        <span class='name'>tf</span>
+      
+      
+        <span class='type'>(<tt>Tmpfile</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>Tmpfile file pointer</p></div>
+      
+    </li>
+  
+</ul>
+
+<p class="tag_title">Returns:</p>
+<ul class="return">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>Tmpfile</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>tf</p></div>
+      
+    </li>
+  
+</ul>
+<p class="tag_title">Raises:</p>
+<ul class="raise">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>rb_eRuntimeError</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>if tf.fp is not open, has an io error</p></div>
+      
+    </li>
+  
+</ul>
+
+</div>
+
+
+</div><table class="source_code">
+  <tr>
+    <td>
+      <pre class="lines">
+
+
+438
+439
+440
+441
+442
+443
+444
+445
+446
+447
+448
+449
+450</pre>
+    </td>
+    <td>
+      <pre class="code"><span class="info file"># File 'ext/tmpfile/tmpfile.c', line 438</span>
+
+static VALUE tmp_seek_end(VALUE obj)
+{
+  Tmpfile *tf;
+
+  //Data_Get_Struct(obj, Tmpfile, tf);
+  TypedData_Get_Struct(obj, Tmpfile, &amp;tmp_type, tf); // Newer form of Data_Get_Struct
+  if(tf-&gt;fp == NULL)
+    rb_raise(rb_eRuntimeError, &quot;tmp_seek_end: File not open!&quot;); //need to change error type.
+
+  if(fseek(tf-&gt;fp,0,SEEK_END) == -1)  //go to the end of the file.
+    rb_raise(rb_eRuntimeError, &quot;tmp_seek_end.fseek %s&quot;, strerror(errno));
+  return obj;
+}</pre>
+    </td>
+  </tr>
+</table>
+</div>
+    
+      <div class="method_details ">
+  <h3 class="signature " id="to_s-instance_method">
+  
+    #<strong>to_s</strong>(tf)  &#x21d2; <tt>String</tt> 
+  
+
+  
+
+  
+</h3><div class="docstring">
+  <div class="discussion">
+    
+
+  </div>
+</div>
+<div class="tags">
+  
+  <div class="docstring">
+  <div class="discussion">
+    <p>Debugging dump of tf structure as a string</p>
+
+  </div>
+</div>
+<div class="tags">
+  
+<p class="tag_title">Returns:</p>
+<ul class="return">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>String</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>tf internal structure</p></div>
+      
+    </li>
+  
+</ul>
+<p class="tag_title">Raises:</p>
+<ul class="raise">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>rb_eRuntimeError</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>if malloc fails</p></div>
+      
+    </li>
+  
+</ul>
+
+</div>
+
+
+</div><table class="source_code">
+  <tr>
+    <td>
+      <pre class="lines">
+
+
+641
+642
+643
+644
+645
+646
+647
+648
+649
+650
+651
+652
+653
+654
+655
+656
+657</pre>
+    </td>
+    <td>
+      <pre class="code"><span class="info file"># File 'ext/tmpfile/tmpfile.c', line 641</span>
+
+static VALUE tmp_to_s(VALUE obj)
+{
+  char *buffer;
+  Tmpfile *tf;
+  VALUE rb_string;
+
+  // Data_Get_Struct(obj, Tmpfile, tf);
+  TypedData_Get_Struct(obj, Tmpfile, &amp;tmp_type, tf); // Newer form of Data_Get_Struct
+
+  if((buffer = malloc(strlen(tf-&gt;filename) + strlen(tf-&gt;flags) + 30)) == NULL)
+    rb_raise(rb_eRuntimeError, &quot;Malloc failed&quot;);
+
+  sprintf(buffer, &quot;filename = \&#39;%s\&#39; flags = \&#39;%s\&#39;&quot;, tf-&gt;filename, tf-&gt;flags);
+  rb_string = rb_str_new2(buffer); // return the string we just read.
+  free(buffer); // rb_string is a copy, so we don&#39;t need the original.
+  return rb_string;
+}</pre>
+    </td>
+  </tr>
+</table>
+</div>
+    
+      <div class="method_details ">
+  <h3 class="signature " id="unlink-instance_method">
+  
+    #<strong>unlink</strong>(tf)  &#x21d2; <tt>Tmpfile</tt> 
+  
+
+  
+
+  
+</h3><div class="docstring">
+  <div class="discussion">
+    
+
+  </div>
+</div>
+<div class="tags">
+  
+  <div class="docstring">
+  <div class="discussion">
+    <p>Immediately delete the files directory entry.
+The file is still open, just not accessible by name</p>
+
+  </div>
+</div>
+<div class="tags">
+  
+<p class="tag_title">Returns:</p>
+<ul class="return">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>Tmpfile</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>tf</p></div>
+      
+    </li>
+  
+</ul>
+
+</div>
+
+
+</div><table class="source_code">
+  <tr>
+    <td>
+      <pre class="lines">
+
+
+616
+617
+618
+619
+620
+621
+622
+623
+624
+625
+626
+627
+628
+629
+630
+631
+632
+633</pre>
+    </td>
+    <td>
+      <pre class="code"><span class="info file"># File 'ext/tmpfile/tmpfile.c', line 616</span>
+
+static VALUE tmp_unlink(VALUE obj)
+{
+  Tmpfile *tf;
+
+  // Data_Get_Struct(obj, Tmpfile, tf);
+  TypedData_Get_Struct(obj, Tmpfile, &amp;tmp_type, tf); // Newer form of Data_Get_Struct
+  if(tf-&gt;no_unlink == -1 || tf-&gt;filename[0] == &#39;\0&#39;)
+    return obj; // Nothing to do. File has already been deleted
+
+  unlink(tf-&gt;filename); //remove the file from disk ### SHOULD CHECK THIS WORKED
+
+  //Forget the name, as the file is now unnamed.
+  //i.e. it can only be accessed via the open file pointer, not by name.
+  //     and it will vanish from the disk once the open fp is closed.
+  tf-&gt;filename[0] = &#39;\0&#39;;
+  tf-&gt;no_unlink = -1;   // mark the file as deleted
+  return obj;
+}</pre>
+    </td>
+  </tr>
+</table>
+</div>
+    
+      <div class="method_details ">
+  <h3 class="signature " id="unlink?-instance_method">
+  
+    #<strong>unlink?</strong>(tf)  &#x21d2; <tt>Boolean</tt> 
+  
+
+  
+
+  
+</h3><div class="docstring">
+  <div class="discussion">
+    
+
+  </div>
+</div>
+<div class="tags">
+  
+  <div class="docstring">
+  <div class="discussion">
+    <p>Test to see if the unlink flag is set.</p>
+
+  </div>
+</div>
+<div class="tags">
+  
+<p class="tag_title">Returns:</p>
+<ul class="return">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>Boolean</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>returns true if we are deleting the files directory entry on close</p></div>
+      
+    </li>
+  
+</ul>
+
+</div>
+
+
+</div><table class="source_code">
+  <tr>
+    <td>
+      <pre class="lines">
+
+
+587
+588
+589
+590
+591
+592
+593
+594</pre>
+    </td>
+    <td>
+      <pre class="code"><span class="info file"># File 'ext/tmpfile/tmpfile.c', line 587</span>
+
+static VALUE tmp_unlink_on_close(VALUE obj)
+{
+  Tmpfile *tf;
+
+  // Data_Get_Struct(obj, Tmpfile, tf);
+  TypedData_Get_Struct(obj, Tmpfile, &amp;tmp_type, tf); // Newer form of Data_Get_Struct
+  return tf-&gt;no_unlink &lt;= 0 ? Qtrue:Qfalse ;
+}</pre>
+    </td>
+  </tr>
+</table>
+</div>
+    
+      <div class="method_details ">
+  <h3 class="signature " id="unlinked?-instance_method">
+  
+    #<strong>unlinked?</strong>(tf)  &#x21d2; <tt>Boolean</tt> 
+  
+
+  
+
+  
+</h3><div class="docstring">
+  <div class="discussion">
+    
+
+  </div>
+</div>
+<div class="tags">
+  
+  <div class="docstring">
+  <div class="discussion">
+    <p>Test to see if the unlink flag is set.</p>
+
+  </div>
+</div>
+<div class="tags">
+  
+<p class="tag_title">Returns:</p>
+<ul class="return">
+  
+    <li>
+      
+      
+        <span class='type'>(<tt>Boolean</tt>)</span>
+      
+      
+      
+        &mdash;
+        <div class='inline'><p>returns true if we are deleting the files directory entry on close</p></div>
+      
+    </li>
+  
+</ul>
+
+</div>
+
+
+</div><table class="source_code">
+  <tr>
+    <td>
+      <pre class="lines">
+
+
+601
+602
+603
+604
+605
+606
+607
+608</pre>
+    </td>
+    <td>
+      <pre class="code"><span class="info file"># File 'ext/tmpfile/tmpfile.c', line 601</span>
+
+static VALUE tmp_unlinked(VALUE obj)
+{
+  Tmpfile *tf;
+
+  // Data_Get_Struct(obj, Tmpfile, tf);
+  TypedData_Get_Struct(obj, Tmpfile, &amp;tmp_type, tf); // Newer form of Data_Get_Struct
+  return tf-&gt;no_unlink == -1 ? Qtrue:Qfalse ;
+}</pre>
+    </td>
+  </tr>
+</table>
+</div>
+    
+  </div>
+
+</div>
+
+      <div id="footer">
+  Generated on Tue Dec  8 13:07:24 2026 by
+  <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
+  0.9.46 (ruby-4.0.10).
+</div>
+
+    </div>
+  </body>
+</html>
