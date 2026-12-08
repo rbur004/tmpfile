@@ -5,6 +5,10 @@ Created a better temporary file gem than the then Ruby tempfile gem.
 
 The newer version of tempfile has improved a lot, so this gem hasn't been needed for sometime. It is still a good reference and test gem for me.
 
+* Docs :: https://rbur004.github.io/tmpfile/
+* Source :: https://github.com/rbur004/wikk_configuration
+* Gem :: https://rubygems.org/gems/tmpfile
+
 ## Installation
 
 Install the gem and add to the application's Gemfile by executing:
@@ -26,11 +30,17 @@ require 'tmpfile'
 
 # Create a named temporary file, that gets deleted at the end of the block
 TmpFileMod::TmpFile.open('/tmp/xxx','w+') do |fd|
-  fd.puts "Hello World #{Time.now}", 10, "no extra new line\n" # Puts add '\n' to first 2 arguments
-  fd.print 'Another '                   # print doesn't add a '\n'
+  # Puts adds a '\n' to first 2 arguments, but not the 3rd, as it already ends in \n
+  fd.puts "Hello World #{Time.now}", 10, "no extra new line\n"
+  
+  # print doesn't add a '\n'
+  fd.print 'Another '
   fd.print "Line\n"
-  fd.rewind                             # Back to the start of the file
-  fd.each_line do |l|                   # Read in line at a time
+
+  # Back to the start of the file
+  fd.rewind
+  # Read in line at a time  
+  fd.each_line do |l|  
     puts l
   end
 end

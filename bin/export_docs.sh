@@ -6,5 +6,5 @@
 
 cd gitdoc
 git add .
-git commit -m "#{PROJECT} Doc release ${VERSION}"
+git commit -m "${PROJECT} Doc release ${VERSION}"
 git push --set-upstream origin gh-pages

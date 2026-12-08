@@ -9,15 +9,15 @@ Gem::Specification.new do |spec|
   spec.email = ["r.burrrowes@burrowes.org"]
 
   spec.summary = "Early ruby c experiment. Building a better tempfile gem"
-  spec.description = "Early ruby c experiment. Building a better tempfile gem"
-  spec.homepage = "https://github.com/rbur004/tmpfile"
+  spec.description = "Create auto-deleting temporary file using libc fopen, fgets, fgetc, ... semantics."
+  spec.homepage = "https://rbur004.github.io/tmpfile/"
   spec.license = "MIT"
   spec.required_ruby_version = ">= 3.1.0"
 
   spec.metadata["allowed_push_host"] = "https://rubygems.org/"
 
   spec.metadata["homepage_uri"] = spec.homepage
-  spec.metadata["source_code_uri"] = spec.homepage
+  spec.metadata["source_code_uri"] = "https://github.com/rbur004/tmpfile"
   spec.metadata["changelog_uri"] = "https://github.com/rbur004/tmpfile/CHANGELOG.md"
 
   # Specify which files should be added to the gem when it is released.

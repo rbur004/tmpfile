@@ -7,4 +7,6 @@ git commit -m "#{PROJECT} release ${VERSION}"
 git tag -a ${VERSION} -m "#{PROJECT} release ${VERSION}"
 git push origin
 
+bin/export_docs.sh
+
 rv run bundle exec rake release
