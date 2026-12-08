@@ -4,7 +4,7 @@ require_relative "lib/tmpfile/version"
 
 Gem::Specification.new do |spec|
   spec.name = "tmpfile"
-  spec.version = Tmpfile::VERSION
+  spec.version = TmpFileMod::VERSION
   spec.authors = ["robertburrowes"]
   spec.email = ["r.burrrowes@burrowes.org"]
 

@@ -5,7 +5,7 @@ require 'time'
 
 class TestTmpfile < Minitest::Test
   def test_that_it_has_a_version_number
-    refute_nil ::Tmpfile::VERSION
+    refute_nil ::TmpFileMod::VERSION
   end
 
   def test_file_create

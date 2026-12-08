@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-module Tmpfile
+module TmpFileMod
   PROJECT="tmpfile"
   VERSION = "1.0.3"
 end

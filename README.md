@@ -7,34 +7,37 @@ The newer version of tempfile has improved a lot, so this gem hasn't been needed
 
 ## Installation
 
-TODO: Replace `UPDATE_WITH_YOUR_GEM_NAME_IMMEDIATELY_AFTER_RELEASE_TO_RUBYGEMS_ORG` with your gem name right after releasing it to RubyGems.org. Please do not do it earlier due to security reasons. Alternatively, replace this section with instructions to install your gem from git if you don't plan to release to RubyGems.org.
-
 Install the gem and add to the application's Gemfile by executing:
 
 ```bash
-bundle add UPDATE_WITH_YOUR_GEM_NAME_IMMEDIATELY_AFTER_RELEASE_TO_RUBYGEMS_ORG
+bundle add tmpfile
 ```
 
 If bundler is not being used to manage dependencies, install the gem by executing:
 
 ```bash
-gem install UPDATE_WITH_YOUR_GEM_NAME_IMMEDIATELY_AFTER_RELEASE_TO_RUBYGEMS_ORG
+gem install tmpfile
 ```
 
 ## Usage
 See test/test_tmpfile.rb
 ```
 require 'tmpfile'
-include
 
 # Create a named temporary file, that gets deleted at the end of the block
 TmpFileMod::TmpFile.open('/tmp/xxx','w+') do |fd|
-	...
+  fd.puts "Hello World #{Time.now}", 10, "no extra new line\n" # Puts add '\n' to first 2 arguments
+  fd.print 'Another '                   # print doesn't add a '\n'
+  fd.print "Line\n"
+  fd.rewind                             # Back to the start of the file
+  fd.each_line do |l|                   # Read in line at a time
+    puts l
+  end
 end
 
 # For debugging, the delete on close can be disabled.
 TmpFileMod::TmpFile.open('/tmp/xxx','w+') do |fd|
-  #fd.no_unlink; #For testing, so we can see what was produced.
+  fd.no_unlink; #For testing, so we can see what was produced.
 	...
 end
 ```
@@ -45,13 +48,15 @@ After checking out the repo, run `bin/setup` to install dependencies. Then, run 
 
 To install this gem onto your local machine, run `bundle exec rake install`. To release a new version, update the version number in `version.rb`, and then run `bundle exec rake release`, which will create a git tag for the version, push git commits and the created tag, and push the `.gem` file to [rubygems.org](https://rubygems.org).
 
-### build test cycle becomes:
+### build test cycle becomes 
+I'm using 'rv run' to isolate my ruby versions for testing.
+If you don't use rv, then drop the 'rv run' prefix 
 ```
 rv run bundle exec rake compile
 rv run rake test
 ```
 
-### Building and installing local gem with rv:
+### Building gem and installing gem locally:
 ```
 rv run gem build tmpfile.gemspec
 rv run bundle exec rake install
