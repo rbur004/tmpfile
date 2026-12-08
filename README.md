@@ -6,7 +6,7 @@ Created a better temporary file gem than the then Ruby tempfile gem.
 The newer version of tempfile has improved a lot, so this gem hasn't been needed for sometime. It is still a good reference and test gem for me.
 
 * Docs :: https://rbur004.github.io/tmpfile/
-* Source :: https://github.com/rbur004/wikk_configuration
+* Source :: https://github.com/rbur004/tmpfile
 * Gem :: https://rubygems.org/gems/tmpfile
 
 ## Installation
